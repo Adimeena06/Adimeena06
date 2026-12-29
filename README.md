@@ -34,7 +34,7 @@ My focus: turning research-grade ideas into working products at the intersection
 <img src="./assets/sec-02.svg" width="100%" alt="02 Tech Arsenal" />
 
 <div align="center">
-<img src="./assets/marquee.svg" width="100%" alt="Scrolling marquee of technologies: Python, Java, JavaScript, Solidity, Dart, SQL, TensorFlow, OpenCV, DeepFace, FastAPI, Flask, HTML, CSS, React, Node.js, Motoko, ICP, Hardhat, MetaMask, Ganache, Flutter, Firebase, Git, GitHub, VS Code, MySQL, Power BI" />
+<img src="./assets/marquee.svg" width="100%" alt="Scrolling marquee of technologies: Python, Java, JavaScript, C++ , Solidity, Dart, SQL, TensorFlow, OpenCV, DeepFace, FastAPI, Flask, HTML, CSS, React, Node.js, Motoko, ICP, Hardhat, MetaMask, Ganache, Flutter, Firebase, Git, GitHub, VS Code, MySQL, Power BI" />
 
 <br/><br/>
 
