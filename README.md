@@ -3,7 +3,7 @@
 <img src="./assets/hero.svg" width="100%" alt="Aditya Meena – Developer Command Center" />
 
 <a href="https://github.com/Adimeena06">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=00F0FF&background=050816&center=true&vCenter=true&width=700&height=56&lines=AI+%26+ML+Engineer;Blockchain+Developer;Solidity+Developer;Web3+Builder;Software+Developer;AI+Researcher" alt="Rotating titles: AI & ML Engineer, Blockchain Developer, Solidity Developer, Web3 Builder, Software Developer, AI Researcher" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=00F0FF&background=050816&center=true&vCenter=true&width=700&height=56&lines=AI+%26+ML+Engineer;Agentic+AI+%26+RAG+Builder;Blockchain+Developer;Solidity+Developer;Web3+Builder;Software+Developer;AI+Researcher" alt="Rotating titles: AI & ML Engineer, Agentic AI & RAG Builder, Blockchain Developer, Solidity Developer, Web3 Builder, Software Developer, AI Researcher" />
 </a>
 
 <br/>
@@ -24,9 +24,9 @@
 </div>
 
 <p align="center">
-I build <b>intelligent systems</b> and <b>decentralized applications</b>: computer-vision pipelines, FastAPI services, React front-ends and Solidity / Motoko smart contracts.<br/>
-Currently pursuing an <b>MCA in Artificial Intelligence &amp; Machine Learning</b>, after a <b>BCA in AI &amp; ML</b> at Sharda University (2023–2026).<br/>
-My focus: turning research-grade ideas into working products at the intersection of <b>AI × Blockchain × Web3</b>.
+MCA student specialising in <b>Artificial Intelligence &amp; Machine Learning</b>.<br/>
+I build end-to-end AI systems across <b>agentic workflows</b>, <b>RAG</b>, <b>knowledge graphs</b> and computer vision, with research guiding the design.<br/>
+Also working at the intersection of <b>AI × Blockchain × Web3</b>.
 </p>
 
 <br/>
@@ -38,44 +38,50 @@ My focus: turning research-grade ideas into working products at the intersection
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%3E_PROGRAMMING-050816?style=flat-square&labelColor=050816&color=00F0FF" alt="Programming" /><br/>
-<img src="https://skillicons.dev/icons?i=py,java,js,solidity,dart,mysql&theme=dark" alt="Python, Java, JavaScript, Solidity, Dart, SQL" /><br/>
-<sub><code>PYTHON · JAVA · JAVASCRIPT · SOLIDITY · DART · SQL</code></sub>
+<img src="https://img.shields.io/badge/%3E_LANGUAGES-050816?style=flat-square&labelColor=050816&color=00F0FF" alt="Languages" /><br/>
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,cpp,solidity,dart&theme=dark" alt="Python, Java, JavaScript, TypeScript, C++, Solidity, Dart" /><br/>
+<sub><code>PYTHON · JAVA · JAVASCRIPT · TYPESCRIPT · C++ · SQL · SOLIDITY · DART</code></sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%3E_AI_%26_MACHINE_LEARNING-050816?style=flat-square&labelColor=050816&color=FF2E93" alt="AI and Machine Learning" /><br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,fastapi,flask&theme=dark" alt="TensorFlow, OpenCV, FastAPI, Flask" />
-<img src="https://img.shields.io/badge/DeepFace-0A1128?style=flat-square" alt="DeepFace" /><br/>
-<sub><code>TENSORFLOW · OPENCV · DEEPFACE · FASTAPI · FLASK</code></sub>
+<img src="https://img.shields.io/badge/%3E_AI_%26_MACHINE_LEARNING-050816?style=flat-square&labelColor=050816&color=FF2E93" alt="AI and machine learning" /><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /><br/>
+<sub><code>PYTORCH · TENSORFLOW · SCIKIT-LEARN · OPENCV · YOLO · DEEPFACE · HUGGING FACE MODELS · NLP · COMPUTER VISION</code></sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%3E_WEB_DEVELOPMENT-050816?style=flat-square&labelColor=050816&color=2D6BFF" alt="Web Development" /><br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" alt="HTML, CSS, React, Node.js" /><br/>
-<sub><code>HTML · CSS · REACT · NODE.JS</code></sub>
+<img src="https://img.shields.io/badge/%3E_GENAI_%26_RAG-050816?style=flat-square&labelColor=050816&color=8B5CF6" alt="Generative AI and RAG" /><br/>
+<sub><code>LANGGRAPH · GRAPHRAG · RAG · HYBRID RETRIEVAL · BM25 · SENTENCE TRANSFORMERS · GEMINI API · LLMs</code></sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/%3E_BACKEND_%26_FRONTEND-050816?style=flat-square&labelColor=050816&color=2D6BFF" alt="Backend and frontend" /><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,nextjs,tailwind,html,css&theme=dark" alt="FastAPI, Flask, Node.js, React, Next.js, Tailwind CSS, HTML, CSS" /><br/>
+<sub><code>FASTAPI · FLASK · NODE.JS · REACT · NEXT.JS · TAILWIND · HTML · CSS</code></sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/%3E_DATA_STORES-050816?style=flat-square&labelColor=050816&color=00F0FF" alt="Data stores" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="PostgreSQL, MySQL" /><br/>
+<sub><code>POSTGRESQL · MYSQL · NEO4J · QDRANT</code></sub>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/%3E_BLOCKCHAIN_%26_WEB3-050816?style=flat-square&labelColor=050816&color=8B5CF6" alt="Blockchain and Web3" /><br/>
-<img src="https://skillicons.dev/icons?i=solidity,hardhat&theme=dark" alt="Solidity, Hardhat" />
-<img src="https://img.shields.io/badge/Motoko-0A1128?style=flat-square" alt="Motoko" />
-<img src="https://img.shields.io/badge/Internet_Computer-0A1128?style=flat-square&logo=internetcomputer&logoColor=8B5CF6" alt="Internet Computer (ICP)" />
-<img src="https://img.shields.io/badge/MetaMask-0A1128?style=flat-square&logo=metamask&logoColor=F6851B" alt="MetaMask" />
-<img src="https://img.shields.io/badge/Ganache-0A1128?style=flat-square" alt="Ganache" /><br/>
+<img src="https://skillicons.dev/icons?i=solidity&theme=dark" alt="Solidity" /><br/>
 <sub><code>SOLIDITY · MOTOKO · ICP · HARDHAT · METAMASK · GANACHE</code></sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%3E_MOBILE-050816?style=flat-square&labelColor=050816&color=39FF88" alt="Mobile Development" /><br/>
+<img src="https://img.shields.io/badge/%3E_MOBILE-050816?style=flat-square&labelColor=050816&color=39FF88" alt="Mobile development" /><br/>
 <img src="https://skillicons.dev/icons?i=flutter,firebase&theme=dark" alt="Flutter, Firebase" /><br/>
 <sub><code>FLUTTER · FIREBASE</code></sub>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/%3E_TOOLS-050816?style=flat-square&labelColor=050816&color=6B7A99" alt="Tools" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,powerbi&theme=dark" alt="Git, GitHub, VS Code, MySQL, Power BI" /><br/>
-<sub><code>GIT · GITHUB · VS CODE · MYSQL · POWER BI</code></sub>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,powerbi&theme=dark" alt="Git, GitHub, Docker, VS Code, Power BI" /><br/>
+<sub><code>GIT · GITHUB · DOCKER · VS CODE · POWER BI</code></sub>
 </div>
 
 <br/>
@@ -84,12 +90,20 @@ My focus: turning research-grade ideas into working products at the intersection
 
 <div align="center">
 
-<img src="./assets/card-1.svg" width="100%" alt="CleanSweep AI – AI-powered smart waste management platform with waste detection and classification, FastAPI backend, React frontend and intelligent municipal dispatch" />
+<a href="https://github.com/Adimeena06/nexus-graphrag">
+  <img src="./assets/card-nexas.svg" width="100%" alt="Adi-Nexas, agentic GraphRAG research prototype with hybrid retrieval and cited answers. Open repository" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Adimeena06/cleansweep-ai-sustainathon">
+  <img src="./assets/card-1.svg" width="100%" alt="CleanSweep AI – AI-powered smart waste management platform with waste detection and classification, FastAPI backend, React frontend and intelligent municipal dispatch" />
+</a>
 
 <br/><br/>
 
 <a href="https://github.com/Adimeena06/organ-donation-blockchain">
-  <img src="./assets/card-2.svg" width="100%" alt="Organ Donation Blockchain – Internet Computer Protocol and Motoko platform with an AI-based donor-recipient matching concept" />
+  <img src="./assets/card-2.svg" width="100%" alt="Organ Donation Blockchain, Internet Computer and Motoko platform with organ-type matching" />
 </a>
 
 <br/><br/>
@@ -105,6 +119,8 @@ My focus: turning research-grade ideas into working products at the intersection
 </div>
 
 ```bash
+$ git clone https://github.com/Adimeena06/nexus-graphrag.git
+$ git clone https://github.com/Adimeena06/cleansweep-ai-sustainathon.git
 $ git clone https://github.com/Adimeena06/organ-donation-blockchain.git
 $ git clone https://github.com/Adimeena06/REMIX.git
 ```
@@ -154,7 +170,38 @@ $ git clone https://github.com/Adimeena06/REMIX.git
 
 <br/>
 
-<img src="./assets/sec-06.svg" width="100%" alt="06 Open Channels – collaborate, build, research" />
+<img src="./assets/sec-06.svg" width="100%" alt="06 Academic Log" />
+
+<img src="./assets/education.svg" width="100%" alt="MCA in AI and ML, IILM University, Greater Noida, 2026–2027. BCA in AI and ML, Sharda University, 2023–2026, CGPA 8.2" />
+
+```text
+$ cat method.cfg
+[1] research before implementation
+[2] build before claiming
+[3] test before shipping
+[4] document what matters
+[5] improve through experimentation
+```
+
+<br/>
+
+<img src="./assets/sec-07.svg" width="100%" alt="07 Research and Experimentation" />
+
+<img src="./assets/card-uaorl.svg" width="100%" alt="UAO-RL: simulator-based study of uncertainty-aware offline reinforcement learning for GPU power-state management" />
+
+**Uncertainty-Aware Offline Reinforcement Learning for Predictive GPU Power-State Management: An Experimental Study of Energy–SLA Trade-offs**
+
+- **Offline RL:** the policy learns from logged data, without exploring on a live system.
+- **Decision:** which power state a GPU should be in, ahead of demand.
+- **Trade-off:** saving energy while limiting service-level (SLA) violations.
+- **Uncertainty:** decisions take into account how reliable the value estimates are.
+- **Data:** Alibaba PAI GPU Cluster Trace 2020.
+
+> This is simulator-based research. It involves no physical GPU deployment and no real-world GPU power measurements.
+
+<br/>
+
+<img src="./assets/sec-08.svg" width="100%" alt="08 Open Channels – collaborate, build, research" />
 
 <p align="center">
 Open to <b>AI &amp; Blockchain projects</b>, <b>research collaboration</b>, <b>open-source contributions</b> and serious opportunities.<br/>
